@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact</title>
+<link href="styles.css" rel="stylesheet"/>
+</head>
+<body><a class="skip-link" href="#main-content">Skip to main content</a>
+<nav aria-label="Main navigation">
+<a href="index.html">Home</a> 
+<a href="skills.html">Skills</a> 
+<a aria-current="page" href="contact.html">Contact</a>
+</nav>
+<main id="main-content" tabindex="-1">
+<h1>Contact</h1>
+<div class="contact-row">
+<div class="contact-box">
+<h2>Address</h2>
+<p>Finan Amare<br/>Syracuse University<br/>720 Sumner Ave<br/>Syracuse, NY</p>
+</div>
+<div class="contact-box">
+<h2>Contact Information</h2>
+<p><a href="mailto:ffamare@syr.edu">ffamare@syr.edu</a></p>
+<p>
+<a href="https://www.linkedin.com/in/finan-amare-5955ab349" rel="noopener noreferrer" target="_blank">
+ My LinkedIn Profile
+                    </a>
+</p>
+</div>
+</div>
+<div class="contact-row">
+<div class="contact-box">
+<h2>Contact Form</h2>
+<form action="https://formspree.io/f/mgavoaqq" method="post">
+<label for="name">Name:</label>
+<input id="name" name="name" type="text"/>
+<label for="reason">Reason for Contact:</label>
+<select id="reason" name="reason">
+<option value="question">Question</option>
+<option value="school">School</option>
+<option value="work">Work</option>
+<option value="other">Other</option>
+</select>
+<label for="message">Message:</label>
+<textarea id="message" name="message" rows="5"></textarea>
+<input type="submit" value="Send message"/>
+</form>
+</div>
+<div class="contact-box">
+<h2>Location</h2>
+<iframe allowfullscreen="" class="contact-map" height="450" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.google.com/maps?q=720+Sumner+Ave+Syracuse+NY&amp;output=embed" style="border:0;" title="Map of 720 Sumner Avenue, Syracuse" width="600"></iframe>
+</div>
+</div>
+</main>
+</body>
+</html>

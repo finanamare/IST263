@@ -1,0 +1,62 @@
+/* Shared styles for all three pages */
+* { box-sizing: border-box; }
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #172b45;
+    background-color: #f4f7fb;
+    margin: 0;
+    line-height: 1.6;
+}
+nav {
+    background-color: #000e54;
+    color: white;
+    padding: 1rem 1.5rem;
+}
+nav a { color: white; text-decoration: none; padding: 0.4rem 0.7rem; }
+nav a:hover, nav a:focus { background-color: #386fa4; text-decoration: underline; }
+nav span { color: white; }
+main { max-width: 1100px; margin: 2rem auto; padding: 0 1.5rem; }
+h1, h2 { color: #000e54; }
+h1 { margin-top: 0; }
+a { color: #145a94; }
+footer { padding: 1rem 1.5rem; max-width: 1100px; margin: auto; }
+footer::after { content: ""; display: block; clear: both; }
+.copyright { float: left; }
+.motto { float: right; }
+.bioimage { max-width: 100%; height: auto; }
+
+/* Skills page */
+.skillsflexbox { display: flex; gap: 2rem; align-items: flex-start; flex-wrap: wrap; }
+.skillstable { flex: 2 1 340px; min-width: 0; overflow-x: auto; }
+.skillsimage { flex: 1 1 220px; min-width: 0; }
+.skillsimage img { display: block; max-width: 100%; height: auto; }
+table { width: 100%; border-collapse: collapse; background: white; }
+caption { font-weight: bold; padding: 0.75rem; }
+th, td { padding: 0.6rem; border: 1px solid #aeb8c6; text-align: left; }
+th { background: #000e54; color: white; }
+.evenrow { background: #e9f0f8; }
+
+/* Contact page: flex-wrap required by Lab 10 */
+.contact-row { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 1.5rem; align-items: flex-start; }
+.contact-box { flex: 1 1 300px; min-width: 0; padding: 1.25rem; border-radius: 8px; background-color: white; }
+.contact-box h2 { margin-top: 0; }
+.linkedin-logo { width: 28px; max-width: 100%; height: auto; vertical-align: middle; }
+form label { display: block; margin-top: 0.75rem; }
+form input[type="text"], form select, form textarea { display: block; width: 100%; max-width: 100%; padding: 0.55rem; border: 1px solid #8b9aaf; border-radius: 4px; font: inherit; }
+form input[type="submit"] { margin-top: 1rem; padding: 0.6rem 1.1rem; background: #000e54; color: white; border: 0; border-radius: 4px; cursor: pointer; }
+.contact-map { display: block; width: 100%; max-width: 100%; height: 350px; }
+
+/* Tablet and mobile: stack the same navigation links */
+@media only screen and (max-width: 800px) {
+    nav a { display: block; width: 100%; padding: 0.6rem 0.8rem; }
+    nav span { display: none; }
+    main { margin: 1.25rem auto; padding: 0 1rem; }
+    .contact-box { flex-basis: 100%; }
+    .copyright, .motto { float: none; }
+}
+
+/* Lab 13: keyboard-visible skip link and focus styles */
+.skip-link { position: absolute; left: 1rem; top: -5rem; z-index: 1000; background: #ffffff; color: #000e54; padding: 0.65rem 1rem; border: 2px solid #000e54; font-weight: bold; }
+.skip-link:focus { top: 0.5rem; }
+a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid #b45309; outline-offset: 3px; }
+nav a[aria-current="page"] { text-decoration: underline; font-weight: bold; }
